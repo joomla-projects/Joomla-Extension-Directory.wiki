@@ -8,8 +8,8 @@ These tasks should be a combination of CSS and editing of the default.php templa
 
 | Task                             | Information Link | Volunteer |
 |----------------------------------|------------------|-----------|
-| Categories and Single Categories (List of Extensions) | [Categories](1.Categories.md)            |  |
-| Single Extensions | [Extension](2.Extensions.md)         |   |
+| Categories and Single Categories (List of Extensions) | [Categories](1.Categories)            |  |
+| Single Extensions | [Extension](2.Extensions)         |   |
 
 
 ## Front End Minor Tasks
@@ -21,7 +21,6 @@ These will need modifications to the Model and in one case a new table and php c
 | Implement Top Rated Search | Link Coming Soon       |   |
 | Implement Most Reviewed Search | Link Coming Soon       |   |
 | Implement New Items Search | Link Coming Soon       |   |
-| Single Extensions | [Extension](2.Extensions.md)         |   |
 
 ## Major Tasks
 
