@@ -1,5 +1,5 @@
-[Home](Home.md)
+[Home](Home)
 
-[Overview](Overview.md)
+[Overview](Overview)
 
-[Tasks to do](Tasks.md)
+[Tasks to do](Tasks)
