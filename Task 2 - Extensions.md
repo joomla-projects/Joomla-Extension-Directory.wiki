@@ -1,3 +1,18 @@
+# Extensions
+
+
+And on clicking on an extension it shows
+
+In JED 3
+![](images/JED3-singleextension.png)
+
+In JED 4
+![](images/JED4-singleextension.png)
+
+The CSS Styling needs refining/redesigning. 
+
+The CSS will need to be added to `media/com_jed/css` and `joomla.asset.json` and respective webassist call and html / css updated in `components/com_jed/tmpl/extension/default.php`
+
 This is an example of `$this->items` for an extension, it contains all of the information including reviews.
 Remember that in JED 4 each extension can have varied data depending on its supply type, i.e. Free Version / Paid Version.
 ```php
@@ -203,7 +218,7 @@ There was a large pool all round her, about four inches deep and reaching half d
 ```
 
 
-To loop through the items, we use 
+To loop through the items, we use
 ```php
 foreach ($this->items as $e) : 
    echo $e->title;

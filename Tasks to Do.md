@@ -8,7 +8,7 @@ These tasks should be a combination of CSS and editing of the default.php templa
 
 | Task                             | Information Link | Volunteer |
 |----------------------------------|------------------|-----------|
-| Categories and Single Categories (List of Extensions) | [Categories](1.Categories)            |  |
+| Categories and Single Categories (List of Extensions) | [Categories]((Task%201%20-%20Categories.md))            |  |
 | Single Extensions | [Extension](2.Extensions)         |   |
 
 
